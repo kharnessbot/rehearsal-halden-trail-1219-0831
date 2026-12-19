@@ -1,0 +1,105 @@
+{
+ "name": "Refund desk",
+ "summary": "Returns",
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Halden rule 1",
+   "source": "Q1",
+   "reason": "the client said so"
+  },
+  {
+   "id": "R2",
+   "text": "Halden rule 2",
+   "source": "Q1",
+   "reason": "the client said so"
+  },
+  {
+   "id": "R3",
+   "text": "Halden rule 3",
+   "source": "Q1",
+   "reason": "the client said so"
+  },
+  {
+   "id": "R4",
+   "text": "Halden rule 4",
+   "source": "Q1",
+   "reason": "the client said so"
+  },
+  {
+   "id": "R5",
+   "text": "Halden rule 5",
+   "source": "Q1",
+   "reason": "the client said so"
+  },
+  {
+   "id": "R8",
+   "text": "Halden rule 8",
+   "source": "Q1",
+   "reason": "the client said so"
+  },
+  {
+   "id": "R9",
+   "text": "Halden rule 9",
+   "source": "Q1",
+   "reason": "the client said so"
+  },
+  {
+   "id": "R10",
+   "text": "Halden rule 10",
+   "source": "Q1",
+   "reason": "the client said so"
+  },
+  {
+   "id": "R11",
+   "text": "Halden rule 11",
+   "source": "Q1",
+   "reason": "the client said so"
+  },
+  {
+   "id": "R12",
+   "text": "Halden rule 12",
+   "source": "Q1",
+   "reason": "the client said so"
+  }
+ ],
+ "intake": {
+  "order_id": {
+   "type": "string",
+   "meaning": "order number"
+  },
+  "injury": {
+   "type": "boolean",
+   "meaning": "hurt"
+  },
+  "legal_threat": {
+   "type": "boolean",
+   "meaning": "lawyer"
+  },
+  "kit_part": {
+   "type": "string",
+   "meaning": "part returned"
+  },
+  "problem": {
+   "type": "enum",
+   "values": [
+    "defective",
+    "none"
+   ],
+   "meaning": "what is wrong"
+  }
+ },
+ "success": "70%",
+ "reply_style": "short",
+ "timezone": "America/New_York",
+ "events": [
+  {
+   "kind": "ticket.created",
+   "meaning": "a message"
+  },
+  {
+   "kind": "approval.decided",
+   "meaning": "a decision"
+  }
+ ]
+}
