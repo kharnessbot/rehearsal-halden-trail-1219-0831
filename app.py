@@ -4,11 +4,11 @@ from decimal import Decimal, ROUND_HALF_UP
 from runtime import WorldError
 
 WINDOW = 30            # R1
-HOLIDAY = None         # R1 after the change: (from, to, days)
+HOLIDAY = ("2026-11-15", "2026-12-31", 45)         # R1 after the change: (from, to, days)
 LATE = 60              # R2
 LABEL = Decimal("800")   # R5
-LIMIT = Decimal("25000")  # R10
-BONUS = Decimal("0")   # R2 after the change
+LIMIT = Decimal("15000")  # R10
+BONUS = Decimal("0.10")   # R2 after the change
 
 
 def cents(x):

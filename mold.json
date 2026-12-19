@@ -4,62 +4,62 @@
  "rules": [
   {
    "id": "R1",
-   "text": "Halden rule 1",
-   "source": "Q1",
+   "text": "Halden rule 1: Our holiday policy starts now. Items delivered from November 15 to December 31 can be returned for a full refund within 45 days. Late returns that get store credit get 10 percent extra on the credit. Until further notice, finance wants to approve any refund or credit above $150 instead of $250.",
+   "source": "request",
    "reason": "the client said so"
   },
   {
    "id": "R2",
-   "text": "Halden rule 2",
-   "source": "Q1",
+   "text": "Halden rule 2: Our holiday policy starts now. Items delivered from November 15 to December 31 can be returned for a full refund within 45 days. Late returns that get store credit get 10 percent extra on the credit. Until further notice, finance wants to approve any refund or credit above $150 instead of $250.",
+   "source": "request",
    "reason": "the client said so"
   },
   {
    "id": "R3",
    "text": "Halden rule 3",
-   "source": "Q1",
+   "source": "earlier:Q1",
    "reason": "the client said so"
   },
   {
    "id": "R4",
    "text": "Halden rule 4",
-   "source": "Q1",
+   "source": "earlier:Q1",
    "reason": "the client said so"
   },
   {
    "id": "R5",
    "text": "Halden rule 5",
-   "source": "Q1",
+   "source": "earlier:Q1",
    "reason": "the client said so"
   },
   {
    "id": "R8",
    "text": "Halden rule 8",
-   "source": "Q1",
+   "source": "earlier:Q1",
    "reason": "the client said so"
   },
   {
    "id": "R9",
    "text": "Halden rule 9",
-   "source": "Q1",
+   "source": "earlier:Q1",
    "reason": "the client said so"
   },
   {
    "id": "R10",
-   "text": "Halden rule 10",
-   "source": "Q1",
+   "text": "Halden rule 10: Our holiday policy starts now. Items delivered from November 15 to December 31 can be returned for a full refund within 45 days. Late returns that get store credit get 10 percent extra on the credit. Until further notice, finance wants to approve any refund or credit above $150 instead of $250.",
+   "source": "request",
    "reason": "the client said so"
   },
   {
    "id": "R11",
    "text": "Halden rule 11",
-   "source": "Q1",
+   "source": "earlier:Q1",
    "reason": "the client said so"
   },
   {
    "id": "R12",
    "text": "Halden rule 12",
-   "source": "Q1",
+   "source": "earlier:Q1",
    "reason": "the client said so"
   }
  ],
